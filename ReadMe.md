@@ -64,7 +64,7 @@ pip install bujji && ollama pull qwen3
 | Total Stars | 132 |
 | Total Forks | 3 |
 | Public Repos | 112 |
-| Followers | 7 |
+| Followers | 6 |
 | Total Commits | 1649 |
 | Grade | **A** |
 
