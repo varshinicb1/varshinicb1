@@ -61,11 +61,11 @@ pip install bujji && ollama pull qwen3
 
 | Metric | Value |
 |--------|-------|
-| Total Stars | 132 |
+| Total Stars | 131 |
 | Total Forks | 3 |
-| Public Repos | 112 |
+| Public Repos | 113 |
 | Followers | 6 |
-| Total Commits | 1744 |
+| Total Commits | 1813 |
 | Grade | **A** |
 
 </span>
